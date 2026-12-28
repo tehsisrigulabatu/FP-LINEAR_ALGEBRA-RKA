@@ -20,7 +20,6 @@ Dataset ini berisi data sintetis konsumsi energi bangunan yang terdiri dari fitu
 ```text
 ├── energy_consumption.csv       
 ├── EnergyConsumption.ipynb 
-├── requirements.txt                 # Daftar library Python yang dibutuhkan
 └── README.md                        # Dokumentasi proyek
 ```
 ## Cara Menjalankan Proyek
@@ -28,13 +27,17 @@ Dataset ini berisi data sintetis konsumsi energi bangunan yang terdiri dari fitu
 Karena proyek ini berbentuk Jupyter Notebook, kode dapat dijalankan melalui dua cara:
 
 ### Opsi 1: Menggunakan Google Colab (Paling Praktis)
-1. Download file `regularized_linear_models.ipynb` dari repository ini (atau buka langsung melalui *GitHub* di Google Colab).
+1. Download file `EnergyConsumption.ipynb` dari repository ini (atau buka langsung melalui *GitHub* di Google Colab).
 2. Download dataset dari tautan [Kaggle](https://www.kaggle.com/datasets/govindaramsriram/energy-consumption-dataset-linear-regression/data), lalu upload file `.csv`-nya ke menu **Files** (ikon folder di sebelah kiri layar Google Colab).
 3. Pastikan *path* pembacaan dataset di sel `pd.read_csv(...)` sesuai dengan lokasi file yang di-upload (contoh: `pd.read_csv("energy_consumption.csv")`).
 4. Klik menu **Runtime** → **Run all** untuk menjalankan seluruh sel secara berurutan.
 
 ### Opsi 2: Menggunakan VS Code / Lokal (Jupyter Notebook)
-1. **Clone repository ini**
+1. **Di terminal, jalankan pip install**
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+```
+2. **Clone repository ini di terminal**
    ```bash
    git clone [https://github.com/tehsisrigulabatu/](https://github.com/tehsisrigulabatu/)<FP-LINEAR_ALGEBRA-RKA>.git
    cd <FP-LINEAR_ALGEBRA-RKA>
