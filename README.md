@@ -18,7 +18,7 @@ Dataset ini berisi data sintetis konsumsi energi bangunan yang terdiri dari fitu
 ## Struktur Folder
 
 ```text
-├── energy_consumption.csv       
+├── test_energy_data.csv       
 ├── EnergyConsumption.ipynb 
 └── README.md                        # Dokumentasi proyek
 ```
@@ -29,7 +29,7 @@ Karena proyek ini berbentuk Jupyter Notebook, kode dapat dijalankan melalui dua 
 ### Opsi 1: Menggunakan Google Colab (Paling Praktis)
 1. Download file `EnergyConsumption.ipynb` dari repository ini (atau buka langsung melalui *GitHub* di Google Colab).
 2. Download dataset dari tautan [Kaggle](https://www.kaggle.com/datasets/govindaramsriram/energy-consumption-dataset-linear-regression/data), lalu upload file `.csv`-nya ke menu **Files** (ikon folder di sebelah kiri layar Google Colab).
-3. Pastikan *path* pembacaan dataset di sel `pd.read_csv(...)` sesuai dengan lokasi file yang di-upload (contoh: `pd.read_csv("energy_consumption.csv")`).
+3. Pastikan *path* pembacaan dataset di sel `pd.read_csv(...)` sesuai dengan lokasi file yang di-upload (contoh: `pd.read_csv("test_energy_data.csv")`).
 4. Klik menu **Runtime** → **Run all** untuk menjalankan seluruh sel secara berurutan.
 
 ### Opsi 2: Menggunakan VS Code / Lokal (Jupyter Notebook)
