@@ -42,3 +42,10 @@ pip install numpy pandas matplotlib seaborn scikit-learn jupyter
    git clone [https://github.com/tehsisrigulabatu/](https://github.com/tehsisrigulabatu/)<FP-LINEAR_ALGEBRA-RKA>.git
    cd <FP-LINEAR_ALGEBRA-RKA>
    ```
+
+#### Kelompok 9
+|Nama|NRP|
+|---|---|
+|Melodia Nur Insani Syadenia Reza|5054261028|
+|Nayla Anindya Azmi|5054261010|
+|Sabira Ziraili Fardiansyah|5054261008|
